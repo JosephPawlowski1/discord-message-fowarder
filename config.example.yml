@@ -1,0 +1,8 @@
+discord:
+  user_token: "YOUR_USER_TOKEN_HERE"
+  source_channel_id: "SOURCE_CHANNEL_ID"
+  target_channel_id: "TARGET_CHANNEL_ID"
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  pokemon_filter:  # Optional - leave empty or remove to forward all pokemon
+    - "Bagon"
+    - "Pawmi"
